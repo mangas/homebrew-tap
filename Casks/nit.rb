@@ -1,6 +1,6 @@
 cask "nit" do
-  version "0.1.23"
-  sha256 "eaed6bb8ab4313668fadb8c1ebc333cb6cf43b801b613230ff71fe579de40491"
+  version "0.1.29"
+  sha256 "1f5f80cf1d06bbc96f03e16846be148e773f9c12836ada4d83579a02b4144276"
 
   url "https://releases.tofus.wtf/nit/macos/v#{version}/nit-aarch64-darwin.zip"
   name "nit"
