@@ -1,24 +1,24 @@
 class Pipit < Formula
   desc "Starlark script engine"
   homepage "https://git.tofus.wtf/fa/pipit"
-  version "0.5.1"
+  version "0.5.2"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://releases.tofus.wtf/pipit/v#{version}/pipit-aarch64-darwin"
-      sha256 "26a8d783d4f379f0c8aa7358530807ca7370b46a7a73f095dfcbf83a5a385982"
+      sha256 "73824733a3ae8a1b8f05086029fe2848e0ffc16d5eddba323559e29bcd2e5607"
     end
   end
 
   on_linux do
     on_intel do
       url "https://releases.tofus.wtf/pipit/v#{version}/pipit-x86_64-linux"
-      sha256 "e78906834eb34e552ef54d2f3048f506d1b938f73ddeaaf569640f1a3f7fde1c"
+      sha256 "fb1688410e38e925be5261ab0ded85931efbaf77f94bb9953ef3a46f0cd2dddb"
     end
     on_arm do
       url "https://releases.tofus.wtf/pipit/v#{version}/pipit-aarch64-linux"
-      sha256 "e7060462658f20cc0c444d094c5639ca071a7129af11d7ef8dfbddd25d47a14a"
+      sha256 "3122210928f351835c6206f91ed6fe98f39f96956c856fd623c9371bad5aaf17"
     end
   end
 
