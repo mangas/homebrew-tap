@@ -1,6 +1,6 @@
 cask "nit" do
-  version "0.1.38"
-  sha256 "827a4d3cd5ab3c1c55c8b741adbadcb947cb9c9815b309ff110c99ce7d920700"
+  version "0.1.39"
+  sha256 "a961b01a6a157558e2f354629264f32c058751432009af4039d2ad60b1ce5284"
 
   url "https://releases.tofus.wtf/nit/macos/v#{version}/nit-aarch64-darwin.zip"
   name "nit"
@@ -11,13 +11,6 @@ cask "nit" do
   depends_on macos: :monterey
 
   app "nit.app"
-
-  # nit.app is signed ad hoc, not notarized: Gatekeeper refuses it while it
-  # carries the quarantine flag the download sets, so the staged copy loses
-  # it before it is moved into place.
-  preflight_steps do
-    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "nit.app"], chdir: "."
-  end
 
   caveats <<~EOS
     nit reads its sources from ~/.config/nit/env, e.g.
