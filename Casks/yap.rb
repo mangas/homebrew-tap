@@ -11,11 +11,4 @@ cask "yap" do
   depends_on macos: :monterey
 
   app "Yap.app"
-
-  # Yap.app is signed ad hoc, not notarized: Gatekeeper refuses it while it
-  # carries the quarantine flag the download sets, so the staged copy loses
-  # it before it is moved into place.
-  preflight_steps do
-    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "Yap.app"], chdir: "."
-  end
 end
