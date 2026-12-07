@@ -12,13 +12,6 @@ cask "nit" do
 
   app "nit.app"
 
-  # nit.app is signed ad hoc, not notarized: Gatekeeper refuses it while it
-  # carries the quarantine flag the download sets, so the staged copy loses
-  # it before it is moved into place.
-  preflight_steps do
-    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "nit.app"], chdir: "."
-  end
-
   caveats <<~EOS
     nit reads its sources from ~/.config/nit/env, e.g.
       NIT_GITHUB_CLIENT_ID=<OAuth App client id>
