@@ -12,7 +12,7 @@ brew tap mangas/tap
 
 ### nit (cask, Apple Silicon)
 
-Pull request review app for GitHub and Forgejo, as `nit.app`. Signed ad hoc, not notarized: the cask clears the quarantine flag so Gatekeeper opens it.
+Pull request review app for GitHub and Forgejo, as `nit.app`. Signed with Developer ID and notarized, sandboxed since 0.1.15 (its first launch moves the app's data into its container).
 
 ```sh
 brew install --cask mangas/tap/nit
@@ -20,7 +20,7 @@ brew install --cask mangas/tap/nit
 
 ### yap (cask, Apple Silicon)
 
-Matrix chat client, as `Yap.app` ([relay-matrix](https://git.tofus.wtf/fa/relay-matrix)). Signed ad hoc, not notarized: the cask clears the quarantine flag so Gatekeeper opens it.
+Matrix chat client, as `Yap.app` ([relay-matrix](https://git.tofus.wtf/fa/relay-matrix)). Signed with Developer ID and notarized, sandboxed since 0.1.15 (its first launch moves the app's data into its container).
 
 ```sh
 brew install --cask mangas/tap/yap
