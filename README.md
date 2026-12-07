@@ -18,6 +18,14 @@ Pull request review app for GitHub and Forgejo, as `nit.app`. Signed ad hoc, not
 brew install --cask mangas/tap/nit
 ```
 
+### yap (cask, Apple Silicon)
+
+Matrix chat client, as `Yap.app` ([relay-matrix](https://git.tofus.wtf/fa/relay-matrix)). Signed ad hoc, not notarized: the cask clears the quarantine flag so Gatekeeper opens it.
+
+```sh
+brew install --cask mangas/tap/yap
+```
+
 ### mcpfile
 
 Declarative MCP server manager for Docker-based MCP servers.
