@@ -13,6 +13,6 @@ cask "yap" do
   app "Yap.app"
 
   # A running Yap that outlives an upgrade loads the new libraries beside
-  # the old ones it has mapped, and crashes.
+  # the old ones it has mapped, and can crash (seen in libmpv).
   uninstall quit: "wtf.tofus.Yap"
 end
