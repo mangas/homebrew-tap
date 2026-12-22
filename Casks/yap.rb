@@ -1,6 +1,6 @@
 cask "yap" do
-  version "0.1.24"
-  sha256 "999017129c93f1dc821ed51db82e56c34a24cf0e1156cb0be89e052e695b531f"
+  version "0.1.25"
+  sha256 "872f1bd70ab66561fc6d54884ffae1886df458d0799b53746c99182d6a3e1b97"
 
   url "https://releases.tofus.wtf/relay-matrix/macos/v#{version}/Yap-aarch64-darwin.zip"
   name "Yap"
