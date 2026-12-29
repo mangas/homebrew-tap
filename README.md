@@ -26,6 +26,15 @@ Matrix chat client, as `Yap.app` ([relay-matrix](https://git.tofus.wtf/fa/relay-
 brew install --cask mangas/tap/yap
 ```
 
+### aerospace (cask)
+
+[Our fork](https://github.com/mangas/AeroSpace) of the AeroSpace window manager, with a `tabs` layout. Signed with Developer ID and notarized. It replaces upstream's cask, so uninstall that one first:
+
+```sh
+brew uninstall --cask nikitabobko/tap/aerospace
+brew install --cask mangas/tap/aerospace
+```
+
 ### mcpfile
 
 Declarative MCP server manager for Docker-based MCP servers.
