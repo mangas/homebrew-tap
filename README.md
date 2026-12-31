@@ -35,6 +35,14 @@ brew uninstall --cask nikitabobko/tap/aerospace
 brew install --cask mangas/tap/aerospace
 ```
 
+### tiler (cask, Apple Silicon)
+
+Tiling window manager, with columns of tabs, as `tiler.app`. Needs macOS 27.3. Signed with Developer ID and notarized.
+
+```sh
+brew install --cask mangas/tap/tiler
+```
+
 ### mcpfile
 
 Declarative MCP server manager for Docker-based MCP servers.
