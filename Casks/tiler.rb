@@ -1,6 +1,6 @@
 cask "tiler" do
-  version "0.2.0"
-  sha256 "0a3b307b92ecb97b89903e331c5a35fb1eb5b6f5fd16ae5b12e15df22684b0fd"
+  version "0.2.1"
+  sha256 "f27f180367ce3fe8243c0f6b275c06afa5de894f47edba671dc9277fd74d92c0"
 
   url "https://releases.tofus.wtf/tiler/v#{version}/tiler-aarch64-darwin.zip"
   name "tiler"
